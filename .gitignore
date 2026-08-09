@@ -1,7 +1,8 @@
-.gradle
+yo6jjs38.gradle
 /local.properties
 /.idea
 *.iml
 .DS_Store
 /build
 /key*
+*.gpg
